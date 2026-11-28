@@ -5,8 +5,7 @@
   
   ✉️  You can contact me at duyngo06052003@gmail.com
   <br>
-  🚀  I'm currently searching for Front-end Developer Position.
-  <br>
+  🚀  I'm currently a Fullstack Developer.
   🤝  I'm open to any chance of learning and collaboration
   <br>
 </div>
